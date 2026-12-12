@@ -17,8 +17,7 @@ import {
 } from "lucide-react";
 
 const IMG = "/mesaposta";
-// TODO: link de checkout da oferta alemã (ainda não enviado) — por enquanto os botões levam à seção da oferta.
-const CHECKOUT_URL = "#oferta";
+const CHECKOUT_URL = "https://pay.hotmart.com/P108931264C?checkoutMode=10";
 const display = "font-display";
 
 /* ------------------------------------------------------------------ */
@@ -97,7 +96,7 @@ const BONUSES = [
     w: 700,
     h: 1070,
     text: "Kurze, lustige Aktivitäten, mit denen Ihre Stunde voller Energie startet: Das Eis bricht, und die ganze Klasse ist sofort bei der Sache.",
-    price: "Statt $19.90",
+    price: "Statt 19,90 €",
   },
   {
     title: "Der-Die-Das Flashcards: Artikel farbig lernen",
@@ -105,7 +104,7 @@ const BONUSES = [
     w: 700,
     h: 1019,
     text: "Farbige Karten für der, die und das – mit Bild und Pluralform. Zum Ausdrucken oder digital, damit sich Ihre Lernenden die Artikel endlich merken.",
-    price: "Statt $24.90",
+    price: "Statt 24,90 €",
   },
   {
     title: "Punkte- & Belohnungssystem: Level-up von A1 bis B1",
@@ -113,7 +112,7 @@ const BONUSES = [
     w: 700,
     h: 986,
     text: "Punkte, Level und Belohnungen, die Ihren Deutschunterricht in ein Spiel verwandeln und die Motivation der ganzen Gruppe hochhalten.",
-    price: "Statt $24.90",
+    price: "Statt 24,90 €",
   },
   {
     title: "Feste & Traditionen im deutschsprachigen Raum",
@@ -121,7 +120,7 @@ const BONUSES = [
     w: 700,
     h: 1022,
     text: "Themenstunden für das ganze Jahr: Advent, Nikolaus, Weihnachten, Fasching, Ostern, St. Martin, Oktoberfest und mehr aus Deutschland, Österreich und der Schweiz.",
-    price: "Statt $29.90",
+    price: "Statt 29,90 €",
   },
 ];
 
@@ -610,10 +609,10 @@ export default function DeutschEntwuerfePage() {
                   </div>
 
                   <p className={`${display} mt-10 text-xl font-extrabold text-ink-strong/60 line-through decoration-2`}>
-                    Statt $127.00
+                    Statt 127,00 €
                   </p>
                   <p className={`${display} mt-1 text-2xl font-black tracking-wide`}>Nur heute</p>
-                  <p className={`${display} mt-1 text-8xl font-black leading-none tracking-tight`}>$10</p>
+                  <p className={`${display} mt-1 text-8xl font-black leading-none tracking-tight`}>10 €</p>
                   <p className="mt-6 inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-bold text-[#1a1a1a] shadow-[var(--shadow-clay-orb)]">
                     <TriangleAlert className="h-4 w-4 text-[#dd0000]" strokeWidth={2.75} />
                     Zahlung in Ihrer Landeswährung möglich.

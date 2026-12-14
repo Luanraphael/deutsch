@@ -36,12 +36,12 @@ const INCLUDES_TOP = [
   HEADLINE,
   "Klare Lernziele für jede Unterrichtsstunde",
   "Zeitplan für jede Unterrichtsphase",
-  "Wortschatz und Redemittel zu jedem Thema",
+  "Wortschatz und Schlüsselbegriffe zu jedem Thema",
   "Interaktive Aktivitäten mit Schritt-für-Schritt-Anleitung",
   "Grammatik-Fokus passend zum Thema jeder Stunde",
   "Bonus 01: 100 Fünf-Minuten-Spiele zum Aufwärmen und Auflockern",
   "Bonus 02: Der-Die-Das Flashcards – Artikel farbig lernen",
-  "Bonus 03: Punkte- & Belohnungssystem – Level-up von A1 bis B1",
+  "Bonus 03: Punkte- & Belohnungssystem – Level-up für Ihre Klasse",
   "Bonus 04: Feste & Traditionen im deutschsprachigen Raum",
 ];
 
@@ -64,7 +64,7 @@ const LESSON_PARTS = [
   {
     icon: Target,
     title: "Lernziele",
-    text: "Jeder Entwurf beginnt mit dem, was Ihre Lernenden am Ende der Stunde können sollen – klar und überprüfbar formuliert.",
+    text: "Jeder Entwurf beginnt mit dem, was Ihre Schülerinnen und Schüler am Ende der Stunde können sollen – klar und überprüfbar formuliert.",
   },
   {
     icon: Clock,
@@ -73,13 +73,13 @@ const LESSON_PARTS = [
   },
   {
     icon: BookOpen,
-    title: "Wortschatz & Redemittel",
-    text: "Der Wortschatz und die wichtigsten Redemittel zum Thema sind bereits zusammengestellt – bereit zum Erklären.",
+    title: "Wortschatz & Schlüsselbegriffe",
+    text: "Der Wortschatz und die wichtigsten Begriffe zum Thema sind bereits zusammengestellt – bereit zum Erklären.",
   },
   {
     icon: Users,
     title: "Aktivitäten",
-    text: "Unterrichtsaktivitäten mit genauer Anleitung, damit Ihre Lernenden wirklich mitmachen und viel sprechen.",
+    text: "Unterrichtsaktivitäten mit genauer Anleitung, damit Ihre Schülerinnen und Schüler wirklich mitmachen und aktiv lernen.",
   },
   {
     icon: PenLine,
@@ -102,15 +102,15 @@ const BONUSES = [
     img: "bonus-02-artikel.webp",
     w: 700,
     h: 1019,
-    text: "Farbige Karten für der, die und das – mit Bild und Pluralform. Zum Ausdrucken oder digital, damit sich Ihre Lernenden die Artikel endlich merken.",
+    text: "Farbige Karten zu Nomen und ihren Artikeln der, die und das – mit Bild und Pluralform. Zum Ausdrucken oder digital, ideal für Ihre Grammatikeinheiten zu Nomen, Artikel und Plural.",
     price: "Statt 24,90 €",
   },
   {
-    title: "Punkte- & Belohnungssystem: Level-up von A1 bis B1",
+    title: "Punkte- & Belohnungssystem: Level-up für Ihre Klasse",
     img: "bonus-03-punkte.webp",
     w: 700,
     h: 986,
-    text: "Punkte, Level und Belohnungen, die Ihren Deutschunterricht in ein Spiel verwandeln und die Motivation der ganzen Gruppe hochhalten.",
+    text: "Punkte, Level und Belohnungen, die Ihren Deutschunterricht in ein Spiel verwandeln und die Motivation der ganzen Klasse hochhalten.",
     price: "Statt 24,90 €",
   },
   {
@@ -143,18 +143,18 @@ const FEATURES = [
 
 const WHY = [
   "Sie sparen Stunden an Vorbereitung: Jede Stunde ist fertig – mit Lernzielen, Zeitplan und Aktivitäten.",
-  "Jede Stunde folgt einem durchdachten Ablauf, damit Ihre Lernenden verstehen, üben und behalten.",
-  "Interaktive Aktivitäten halten die ganze Gruppe von Anfang bis Ende aktiv.",
+  "Jede Stunde folgt einem durchdachten Ablauf, damit Ihre Schülerinnen und Schüler verstehen, üben und behalten.",
+  "Interaktive Aktivitäten halten die ganze Klasse von Anfang bis Ende aktiv.",
   "Ein klarer Grammatik-Fokus pro Stunde sorgt für sichtbare Fortschritte.",
   "Ihr Unterricht wird strukturierter und professioneller – Woche für Woche in gleichbleibender Qualität.",
 ];
 
 const FOR_WHOM = [
-  "DaF/DaZ-Lehrkräfte, die Zeit bei der Unterrichtsvorbereitung sparen möchten.",
-  "Sprachschulen und Institute, die einheitliche Unterrichtsinhalte brauchen.",
-  "Privatlehrkräfte, die Deutsch vor Ort oder online unterrichten.",
-  "Neue Lehrkräfte, die eine verlässliche Grundlage für ihren Unterricht suchen.",
-  "Alle Lehrkräfte, deren Lernende schneller Fortschritte im Deutschen machen sollen.",
+  "Deutschlehrkräfte, die Zeit bei der Unterrichtsvorbereitung sparen möchten.",
+  "Schulen und Fachschaften Deutsch, die einheitliche Unterrichtsinhalte brauchen.",
+  "Nachhilfelehrkräfte, die Deutsch vor Ort oder online unterrichten.",
+  "Referendarinnen, Referendare und neue Lehrkräfte, die eine verlässliche Grundlage für ihren Unterricht suchen.",
+  "Alle Lehrkräfte, deren Schülerinnen und Schüler im Fach Deutsch schneller Fortschritte machen sollen.",
 ];
 
 const OFFER_ITEMS = [
@@ -163,7 +163,7 @@ const OFFER_ITEMS = [
   "Jede Stunde mit Lernzielen, Zeitplan, Wortschatz, Aktivitäten und Grammatik-Fokus",
   "Bonus 01: 100 Fünf-Minuten-Spiele zum Aufwärmen und Auflockern",
   "Bonus 02: Der-Die-Das Flashcards – Artikel farbig lernen",
-  "Bonus 03: Punkte- & Belohnungssystem – Level-up von A1 bis B1",
+  "Bonus 03: Punkte- & Belohnungssystem – Level-up für Ihre Klasse",
   "Bonus 04: Feste & Traditionen im deutschsprachigen Raum",
   "Fertige Materialien als PDF und in digitaler Form",
   "Sofortiger Zugang, sicherer Download und unbegrenzte Nutzung",
@@ -370,7 +370,7 @@ export default function DeutschEntwuerfePage() {
             <p className="mt-7 text-lg font-medium leading-relaxed text-ink-strong/90 sm:text-xl">
               Komplette, sofort einsetzbare Deutschstunden mit{" "}
               <SoftMark>Lernzielen, Zeitplan, Wortschatz, Aktivitäten und Grammatik-Fokus</SoftMark> – damit Sie Stunden
-              an Vorbereitung sparen und Ihre Lernenden schneller Fortschritte machen.
+              an Vorbereitung sparen und Ihre Schülerinnen und Schüler schneller Fortschritte machen.
             </p>
 
             <CheckList items={HERO_BULLETS} onYellow className="mt-8 w-full text-left" />

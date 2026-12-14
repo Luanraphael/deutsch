@@ -36,13 +36,13 @@ const INCLUDES_TOP = [
   HEADLINE,
   "Klare Lernziele für jede Unterrichtsstunde",
   "Zeitplan für jede Unterrichtsphase",
-  "Wortschatz und Schlüsselbegriffe zu jedem Thema",
+  "Merkregeln und Beispiele zu jedem Thema",
   "Interaktive Aktivitäten mit Schritt-für-Schritt-Anleitung",
-  "Grammatik-Fokus passend zum Thema jeder Stunde",
+  "Themen aus dem Lehrplan: Erörterung, Gedichtanalyse, Kurzgeschichte, Grammatik, Rechtschreibung und mehr",
   "Bonus 01: 100 Fünf-Minuten-Spiele zum Aufwärmen und Auflockern",
   "Bonus 02: Der-Die-Das Flashcards – Artikel farbig lernen",
   "Bonus 03: Punkte- & Belohnungssystem – Level-up für Ihre Klasse",
-  "Bonus 04: Feste & Traditionen im deutschsprachigen Raum",
+  "Bonus 04: Klassenarbeiten mit Erwartungshorizont – fertig zum Ausdrucken",
 ];
 
 const INCLUDES_BOTTOM = [
@@ -68,13 +68,13 @@ const LESSON_PARTS = [
   },
   {
     icon: Clock,
-    title: "Zeitplan",
+    title: "Ablauf (45 Minuten)",
     text: "Sie sehen auf einen Blick, wie viele Minuten jede Phase dauert. So bleibt die Stunde von Anfang bis Ende im Takt.",
   },
   {
     icon: BookOpen,
-    title: "Wortschatz & Schlüsselbegriffe",
-    text: "Der Wortschatz und die wichtigsten Begriffe zum Thema sind bereits zusammengestellt – bereit zum Erklären.",
+    title: "Merkregeln & Beispiele",
+    text: "Die wichtigsten Regeln, Merkmale und Fachbegriffe sind kompakt zusammengefasst und mit klaren Beispielen erklärt.",
   },
   {
     icon: Users,
@@ -83,8 +83,8 @@ const LESSON_PARTS = [
   },
   {
     icon: PenLine,
-    title: "Grammatik-Fokus",
-    text: "Jede Stunde übt gezielt eine Grammatikstruktur, die zum Thema passt – kurz erklärt und sofort angewendet.",
+    title: "Sicherung",
+    text: "Jede Stunde endet mit einer Sicherungsphase, in der die Ergebnisse festgehalten werden – damit das Gelernte wirklich bleibt.",
   },
 ];
 
@@ -109,16 +109,16 @@ const BONUSES = [
     title: "Punkte- & Belohnungssystem: Level-up für Ihre Klasse",
     img: "bonus-03-punkte.webp",
     w: 700,
-    h: 986,
+    h: 982,
     text: "Punkte, Level und Belohnungen, die Ihren Deutschunterricht in ein Spiel verwandeln und die Motivation der ganzen Klasse hochhalten.",
     price: "Statt 24,90 €",
   },
   {
-    title: "Feste & Traditionen im deutschsprachigen Raum",
-    img: "bonus-04-feste.webp",
+    title: "Klassenarbeiten mit Erwartungshorizont",
+    img: "bonus-04-klassenarbeiten.webp",
     w: 700,
-    h: 1022,
-    text: "Themenstunden für das ganze Jahr: Advent, Nikolaus, Weihnachten, Fasching, Ostern, St. Martin, Oktoberfest und mehr aus Deutschland, Österreich und der Schweiz.",
+    h: 966,
+    text: "Fertige Klassenarbeiten zu Textverständnis, Analyse sowie Sprache und Form – jeweils mit Erwartungshorizont und Punkteverteilung. Ausdrucken, schreiben lassen und in der Hälfte der Zeit korrigieren.",
     price: "Statt 29,90 €",
   },
 ];
@@ -145,7 +145,7 @@ const WHY = [
   "Sie sparen Stunden an Vorbereitung: Jede Stunde ist fertig – mit Lernzielen, Zeitplan und Aktivitäten.",
   "Jede Stunde folgt einem durchdachten Ablauf, damit Ihre Schülerinnen und Schüler verstehen, üben und behalten.",
   "Interaktive Aktivitäten halten die ganze Klasse von Anfang bis Ende aktiv.",
-  "Ein klarer Grammatik-Fokus pro Stunde sorgt für sichtbare Fortschritte.",
+  "Klare Merkregeln und Sicherungsphasen sorgen für sichtbare Fortschritte.",
   "Ihr Unterricht wird strukturierter und professioneller – Woche für Woche in gleichbleibender Qualität.",
 ];
 
@@ -160,11 +160,11 @@ const FOR_WHOM = [
 const OFFER_ITEMS = [
   "Alle Materialien druckfertig und direkt im Unterricht einsetzbar.",
   HEADLINE,
-  "Jede Stunde mit Lernzielen, Zeitplan, Wortschatz, Aktivitäten und Grammatik-Fokus",
+  "Jede Stunde mit Lernzielen, Ablauf, Merkregeln, Aktivitäten und Sicherung",
   "Bonus 01: 100 Fünf-Minuten-Spiele zum Aufwärmen und Auflockern",
   "Bonus 02: Der-Die-Das Flashcards – Artikel farbig lernen",
   "Bonus 03: Punkte- & Belohnungssystem – Level-up für Ihre Klasse",
-  "Bonus 04: Feste & Traditionen im deutschsprachigen Raum",
+  "Bonus 04: Klassenarbeiten mit Erwartungshorizont – fertig zum Ausdrucken",
   "Fertige Materialien als PDF und in digitaler Form",
   "Sofortiger Zugang, sicherer Download und unbegrenzte Nutzung",
   "Lebenslanger Zugang",
@@ -361,15 +361,15 @@ export default function DeutschEntwuerfePage() {
             <Image
               src={`${IMG}/entwuerfe-hauptbild.webp`}
               alt={KIT}
-              width={1385}
-              height={1040}
+              width={1400}
+              height={1055}
               priority
               className="mx-auto mt-7 w-full"
             />
 
             <p className="mt-7 text-lg font-medium leading-relaxed text-ink-strong/90 sm:text-xl">
               Komplette, sofort einsetzbare Deutschstunden mit{" "}
-              <SoftMark>Lernzielen, Zeitplan, Wortschatz, Aktivitäten und Grammatik-Fokus</SoftMark> – damit Sie Stunden
+              <SoftMark>Lernzielen, Ablauf, Merkregeln, Aktivitäten und Sicherung</SoftMark> – damit Sie Stunden
               an Vorbereitung sparen und Ihre Schülerinnen und Schüler schneller Fortschritte machen.
             </p>
 
@@ -393,8 +393,8 @@ export default function DeutschEntwuerfePage() {
             <Image
               src={`${IMG}/entwuerfe-hauptbild.webp`}
               alt={`Materialien: ${KIT}`}
-              width={1385}
-              height={1040}
+              width={1400}
+              height={1055}
               className="mt-8 w-full"
             />
 
@@ -431,7 +431,7 @@ export default function DeutschEntwuerfePage() {
               <h3 className={`${display} px-2 text-center text-2xl font-extrabold leading-tight text-ink-strong`}>
                 150 komplette Unterrichtsstunden, sofort einsetzbar
               </h3>
-              <Image src={`${IMG}/entwuerfe-hauptbild.webp`} alt={KIT} width={1385} height={1040} className="w-full" />
+              <Image src={`${IMG}/entwuerfe-hauptbild.webp`} alt={KIT} width={1400} height={1055} className="w-full" />
             </article>
 
             <h3 className={`${display} mt-12 text-center text-2xl font-extrabold leading-tight text-ink-strong sm:text-3xl`}>
@@ -541,8 +541,8 @@ export default function DeutschEntwuerfePage() {
             <Image
               src={`${IMG}/entwuerfe-hauptbild.webp`}
               alt={`Materialien: ${KIT}`}
-              width={1385}
-              height={1040}
+              width={1400}
+              height={1055}
               className="mt-8 w-full"
             />
 
@@ -591,8 +591,8 @@ export default function DeutschEntwuerfePage() {
                   <Image
                     src={`${IMG}/entwuerfe-hauptbild.webp`}
                     alt={KIT}
-                    width={1385}
-                    height={1040}
+                    width={1400}
+                    height={1055}
                     className="mt-8 w-full"
                   />
 

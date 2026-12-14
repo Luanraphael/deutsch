@@ -6,7 +6,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "150 fertige Deutsch-Unterrichtsentwürfe",
   description:
-    "150 fertige Deutsch-Unterrichtsentwürfe, noch heute herunterladen und direkt im Unterricht einsetzen! Jede Stunde mit Lernzielen, Zeitplan, Wortschatz, Aktivitäten und Grammatik-Fokus.",
+    "150 fertige Deutsch-Unterrichtsentwürfe, noch heute herunterladen und direkt im Unterricht einsetzen! Jede Stunde mit Lernzielen, Ablauf, Merkregeln, Aktivitäten und Sicherung.",
 };
 
 export const viewport: Viewport = {

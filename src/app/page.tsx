@@ -64,7 +64,7 @@ const LESSON_PARTS = [
   {
     icon: Target,
     title: "Lernziele",
-    text: "Jeder Entwurf beginnt mit dem, was Ihre Schülerinnen und Schüler am Ende der Stunde können sollen – klar und überprüfbar formuliert.",
+    text: "Jeder Unterrichtsentwurf beginnt mit dem, was Ihre Schülerinnen und Schüler am Ende der Stunde können sollen – klar und überprüfbar formuliert.",
   },
   {
     icon: Clock,
@@ -127,7 +127,7 @@ const FEATURES = [
   {
     img: "icone-imprime.jpg",
     title: "Einfach ausdrucken",
-    text: "Laden Sie die Entwürfe und Materialien herunter und drucken Sie sie zu Hause, in der Schule oder wo Sie möchten – in hoher Qualität, bereit für den Unterricht.",
+    text: "Laden Sie die Unterrichtsentwürfe und Materialien herunter und drucken Sie sie zu Hause, in der Schule oder wo Sie möchten – in hoher Qualität, bereit für den Unterricht.",
   },
   {
     img: "icone-acceso-seguro.png",
@@ -376,7 +376,7 @@ export default function DeutschEntwuerfePage() {
             <CheckList items={HERO_BULLETS} onYellow className="mt-8 w-full text-left" />
 
             <CtaButton href="#oferta" className="mt-10">
-              JA, ICH WILL ALLE ENTWÜRFE
+              JA, ICH WILL DIE 150 UNTERRICHTSSTUNDEN
             </CtaButton>
           </Container>
         </YellowSlab>
@@ -435,7 +435,7 @@ export default function DeutschEntwuerfePage() {
             </article>
 
             <h3 className={`${display} mt-12 text-center text-2xl font-extrabold leading-tight text-ink-strong sm:text-3xl`}>
-              <Mark>Jeder Entwurf</Mark> enthält:
+              <Mark>Jeder Unterrichtsentwurf</Mark> enthält:
             </h3>
 
             <div className="mt-8 flex flex-col gap-6">
@@ -453,7 +453,7 @@ export default function DeutschEntwuerfePage() {
             </div>
 
             <div className="mt-12 flex justify-center">
-              <CtaButton href="#oferta">JA, ICH WILL ALLE ENTWÜRFE</CtaButton>
+              <CtaButton href="#oferta">JA, ICH WILL DIE 150 UNTERRICHTSSTUNDEN</CtaButton>
             </div>
           </Container>
 
@@ -480,7 +480,7 @@ export default function DeutschEntwuerfePage() {
               </IconOrb>
             </div>
             <p className="mt-8 text-center text-lg font-medium leading-relaxed text-ink-strong/90">
-              Wenn Sie jetzt kaufen, erhalten Sie nicht nur alle Entwürfe, sondern auch <SoftMark>exklusive Boni</SoftMark>
+              Wenn Sie jetzt kaufen, erhalten Sie nicht nur alle 150 Unterrichtsentwürfe, sondern auch <SoftMark>exklusive Boni</SoftMark>
               , die Ihren Deutschunterricht lebendiger, anschaulicher und motivierender machen.
             </p>
 
@@ -496,7 +496,7 @@ export default function DeutschEntwuerfePage() {
             </div>
 
             <div className="mt-12 flex justify-center">
-              <CtaButton href="#oferta">JA, ICH WILL ALLE ENTWÜRFE</CtaButton>
+              <CtaButton href="#oferta">JA, ICH WILL DIE 150 UNTERRICHTSSTUNDEN</CtaButton>
             </div>
           </Container>
         </YellowSlab>

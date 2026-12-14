@@ -40,7 +40,7 @@ const INCLUDES_TOP = [
   "Interaktive Aktivitäten mit Schritt-für-Schritt-Anleitung",
   "Themen aus dem Lehrplan: Erörterung, Gedichtanalyse, Kurzgeschichte, Grammatik, Rechtschreibung und mehr",
   "Bonus 01: 100 Fünf-Minuten-Spiele zum Aufwärmen und Auflockern",
-  "Bonus 02: Der-Die-Das Flashcards – Artikel farbig lernen",
+  "Bonus 02: Rechtschreib-Profi – 100 Übungsblätter zu das/dass, Kommasetzung und Groß- und Kleinschreibung",
   "Bonus 03: Punkte- & Belohnungssystem – Level-up für Ihre Klasse",
   "Bonus 04: Klassenarbeiten mit Erwartungshorizont – fertig zum Ausdrucken",
 ];
@@ -98,11 +98,11 @@ const BONUSES = [
     price: "Statt 19,90 €",
   },
   {
-    title: "Der-Die-Das Flashcards: Artikel farbig lernen",
-    img: "bonus-02-artikel.webp",
+    title: "Rechtschreib-Profi: 100 Übungsblätter",
+    img: "bonus-02-rechtschreibung.webp",
     w: 700,
-    h: 1019,
-    text: "Farbige Karten zu Nomen und ihren Artikeln der, die und das – mit Bild und Pluralform. Zum Ausdrucken oder digital, ideal für Ihre Grammatikeinheiten zu Nomen, Artikel und Plural.",
+    h: 988,
+    text: "100 druckfertige Übungsblätter zu den häufigsten Fehlerquellen: das/dass, Kommasetzung sowie Groß- und Kleinschreibung. Ideal für Übungsphasen, Hausaufgaben und die gezielte Vorbereitung auf Klassenarbeiten.",
     price: "Statt 24,90 €",
   },
   {
@@ -162,7 +162,7 @@ const OFFER_ITEMS = [
   HEADLINE,
   "Jede Stunde mit Lernzielen, Ablauf, Merkregeln, Aktivitäten und Sicherung",
   "Bonus 01: 100 Fünf-Minuten-Spiele zum Aufwärmen und Auflockern",
-  "Bonus 02: Der-Die-Das Flashcards – Artikel farbig lernen",
+  "Bonus 02: Rechtschreib-Profi – 100 Übungsblätter zu das/dass, Kommasetzung und Groß- und Kleinschreibung",
   "Bonus 03: Punkte- & Belohnungssystem – Level-up für Ihre Klasse",
   "Bonus 04: Klassenarbeiten mit Erwartungshorizont – fertig zum Ausdrucken",
   "Fertige Materialien als PDF und in digitaler Form",

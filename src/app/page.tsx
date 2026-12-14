@@ -1,18 +1,17 @@
 import Image from "next/image";
 import type { ReactNode } from "react";
 import {
-  BookOpen,
   Check,
   ChevronsDown,
   Clock,
   Gift,
+  ListChecks,
+  MessagesSquare,
   Minus,
-  PenLine,
   Plus,
+  Printer,
   ShieldCheck,
   Target,
-  TriangleAlert,
-  Users,
 } from "lucide-react";
 
 const IMG = "/mesaposta";
@@ -24,7 +23,6 @@ const display = "font-display";
 /* ------------------------------------------------------------------ */
 
 const KIT = "150 fertige Deutsch-Unterrichtsentwürfe";
-const HEADLINE = "150 fertige Deutsch-Unterrichtsentwürfe, noch heute herunterladen und direkt im Unterricht einsetzen!";
 
 const HERO_BULLETS = [
   "Lebenslanger Zugang",
@@ -32,19 +30,19 @@ const HERO_BULLETS = [
   "7 Tage Geld-zurück-Garantie",
 ];
 
-const INCLUDES_TOP = [
-  HEADLINE,
-  "Klare Lernziele für jede Unterrichtsstunde",
-  "Zeitplan für jede Unterrichtsphase",
-  "Merkregeln und Beispiele zu jedem Thema",
-  "Interaktive Aktivitäten mit Schritt-für-Schritt-Anleitung",
-  "Themen aus dem Lehrplan: Erörterung, Gedichtanalyse, Kurzgeschichte, Grammatik, Rechtschreibung und mehr",
+// Recapitulação depois dos bônus: tudo o que o lead recebe.
+const RECAP_ITEMS = [
+  "150 Unterrichtsentwürfe für Deutsch als PDF, von der ersten bis zur letzten Minute durchgeplant",
+  "Vollständiger Stundenkopf mit Thema, Niveau (A1 bis B2) und Lernziel",
+  "Materialliste für jede Stunde, damit Sie nichts improvisieren müssen",
+  "Minutengenauer Ablauf für 45 Minuten: Einstieg, Erarbeitung, Übung und Sicherung",
+  "Schritt-für-Schritt-Leitfaden für die Lehrkraft mit Impulsfragen und Hinweisen zur Fehlerkorrektur",
+  "Druckfertige Arbeitsblätter für Ihre Schülerinnen und Schüler",
   "Bonus 01: 100 Fünf-Minuten-Spiele zum Aufwärmen und Auflockern",
-  "Bonus 02: Rechtschreib-Profi – 100 Übungsblätter zu das/dass, Kommasetzung und Groß- und Kleinschreibung",
-  "Bonus 03: Punkte- & Belohnungssystem – Level-up für Ihre Klasse",
-  "Bonus 04: Klassenarbeiten mit Erwartungshorizont – fertig zum Ausdrucken",
+  "Bonus 02: Rechtschreib-Profi mit 100 Übungsblättern zu das/dass, Kommasetzung sowie Groß- und Kleinschreibung",
+  "Bonus 03: Punkte- & Belohnungssystem (Level-up für Ihre Klasse)",
+  "Bonus 04: Klassenarbeiten mit Erwartungshorizont, fertig zum Ausdrucken",
 ];
-
 const INCLUDES_BOTTOM = [
   "Druckfertige Vorlagen für den direkten Einsatz im Unterricht",
   "Fertige Materialien als PDF und in digitaler Form",
@@ -63,28 +61,28 @@ const TRUST_BADGES = [
 const LESSON_PARTS = [
   {
     icon: Target,
-    title: "Lernziele",
-    text: "Jeder Unterrichtsentwurf beginnt mit dem, was Ihre Schülerinnen und Schüler am Ende der Stunde können sollen – klar und überprüfbar formuliert.",
+    title: "Vollständiger Stundenkopf (Thema, Niveau und Lernziel)",
+    text: "Welches Thema unterrichtet wird, für welches Niveau (A1 bis B2) und was Ihre Schülerinnen und Schüler am Ende der Stunde können.",
+  },
+  {
+    icon: ListChecks,
+    title: "Materialliste",
+    text: "Was Sie vor der Stunde bereitlegen: Tafel, ausgedruckte Arbeitsblätter, Kärtchen zum Ausschneiden oder Beamer. So müssen Sie nichts improvisieren.",
   },
   {
     icon: Clock,
-    title: "Ablauf (45 Minuten)",
-    text: "Sie sehen auf einen Blick, wie viele Minuten jede Phase dauert. So bleibt die Stunde von Anfang bis Ende im Takt.",
+    title: "Minutengenauer Ablauf (45 Minuten)",
+    text: "Die genaue Zeiteinteilung: Einstieg (5 Min.) → Erarbeitung des Themas (10 Min.) → Angeleitete Übungsphase (20 Min.) → Sicherung und Abschluss (10 Min.).",
   },
   {
-    icon: BookOpen,
-    title: "Merkregeln & Beispiele",
-    text: "Die wichtigsten Regeln, Merkmale und Fachbegriffe sind kompakt zusammengefasst und mit klaren Beispielen erklärt.",
+    icon: MessagesSquare,
+    title: "Leitfaden für die Lehrkraft",
+    text: "Schritt-für-Schritt-Anweisungen für jede Phase, Impulsfragen, die Ihre Klasse aktivieren, und Hinweise, wie Sie typische Fehler korrigieren.",
   },
   {
-    icon: Users,
-    title: "Aktivitäten",
-    text: "Unterrichtsaktivitäten mit genauer Anleitung, damit Ihre Schülerinnen und Schüler wirklich mitmachen und aktiv lernen.",
-  },
-  {
-    icon: PenLine,
-    title: "Sicherung",
-    text: "Jede Stunde endet mit einer Sicherungsphase, in der die Ergebnisse festgehalten werden – damit das Gelernte wirklich bleibt.",
+    icon: Printer,
+    title: "Druckfertige Arbeitsblätter",
+    text: "Das Material für Ihre Schülerinnen und Schüler ist fertig gestaltet und kann in der Übungsphase sofort verteilt werden.",
   },
 ];
 
@@ -118,7 +116,7 @@ const BONUSES = [
     img: "bonus-04-klassenarbeiten.webp",
     w: 700,
     h: 966,
-    text: "Fertige Klassenarbeiten zu Textverständnis, Analyse sowie Sprache und Form – jeweils mit Erwartungshorizont und Punkteverteilung. Ausdrucken, schreiben lassen und in der Hälfte der Zeit korrigieren.",
+    text: "Fertige Klassenarbeiten zu Textverständnis, Analyse sowie Sprache und Form, jeweils mit Erwartungshorizont und Punkteverteilung. Ausdrucken, schreiben lassen und in der Hälfte der Zeit korrigieren.",
     price: "Statt 29,90 €",
   },
 ];
@@ -127,7 +125,7 @@ const FEATURES = [
   {
     img: "icone-imprime.jpg",
     title: "Einfach ausdrucken",
-    text: "Laden Sie die Unterrichtsentwürfe und Materialien herunter und drucken Sie sie zu Hause, in der Schule oder wo Sie möchten – in hoher Qualität, bereit für den Unterricht.",
+    text: "Laden Sie die Unterrichtsentwürfe und Materialien herunter und drucken Sie sie zu Hause, in der Schule oder wo Sie möchten. In hoher Qualität und bereit für den Unterricht.",
   },
   {
     img: "icone-acceso-seguro.png",
@@ -141,36 +139,17 @@ const FEATURES = [
   },
 ];
 
-const WHY = [
-  "Sie sparen Stunden an Vorbereitung: Jede Stunde ist fertig – mit Lernzielen, Zeitplan und Aktivitäten.",
-  "Jede Stunde folgt einem durchdachten Ablauf, damit Ihre Schülerinnen und Schüler verstehen, üben und behalten.",
-  "Interaktive Aktivitäten halten die ganze Klasse von Anfang bis Ende aktiv.",
-  "Klare Merkregeln und Sicherungsphasen sorgen für sichtbare Fortschritte.",
-  "Ihr Unterricht wird strukturierter und professioneller – Woche für Woche in gleichbleibender Qualität.",
-];
-
-const FOR_WHOM = [
-  "Deutschlehrkräfte, die Zeit bei der Unterrichtsvorbereitung sparen möchten.",
-  "Schulen und Fachschaften Deutsch, die einheitliche Unterrichtsinhalte brauchen.",
-  "Nachhilfelehrkräfte, die Deutsch vor Ort oder online unterrichten.",
-  "Referendarinnen, Referendare und neue Lehrkräfte, die eine verlässliche Grundlage für ihren Unterricht suchen.",
-  "Alle Lehrkräfte, deren Schülerinnen und Schüler im Fach Deutsch schneller Fortschritte machen sollen.",
-];
-
 const OFFER_ITEMS = [
-  "Alle Materialien druckfertig und direkt im Unterricht einsetzbar.",
-  HEADLINE,
-  "Jede Stunde mit Lernzielen, Ablauf, Merkregeln, Aktivitäten und Sicherung",
+  "150 Unterrichtsentwürfe für Deutsch als PDF, sofort einsetzbar",
+  "In jedem Unterrichtsentwurf: Stundenkopf, Materialliste, minutengenauer Ablauf, Leitfaden für die Lehrkraft und Arbeitsblätter",
   "Bonus 01: 100 Fünf-Minuten-Spiele zum Aufwärmen und Auflockern",
-  "Bonus 02: Rechtschreib-Profi – 100 Übungsblätter zu das/dass, Kommasetzung und Groß- und Kleinschreibung",
-  "Bonus 03: Punkte- & Belohnungssystem – Level-up für Ihre Klasse",
-  "Bonus 04: Klassenarbeiten mit Erwartungshorizont – fertig zum Ausdrucken",
-  "Fertige Materialien als PDF und in digitaler Form",
+  "Bonus 02: Rechtschreib-Profi mit 100 Übungsblättern",
+  "Bonus 03: Punkte- & Belohnungssystem (Level-up für Ihre Klasse)",
+  "Bonus 04: Klassenarbeiten mit Erwartungshorizont",
   "Sofortiger Zugang, sicherer Download und unbegrenzte Nutzung",
   "Lebenslanger Zugang",
   "Sofortige Zustellung per E-Mail",
 ];
-
 const FAQ: { q: string; a: ReactNode }[] = [
   {
     q: "Wie erhalte ich die Materialien?",
@@ -189,7 +168,7 @@ const FAQ: { q: string; a: ReactNode }[] = [
     q: "Sind die Materialien gedruckt oder digital?",
     a: (
       <>
-        <strong>Die Materialien sind zu 100 % digital</strong>, aber <strong>sofort druckbar</strong> – mit jedem
+        <strong>Die Materialien sind zu 100 % digital</strong>, lassen sich aber <strong>sofort ausdrucken</strong>, mit jedem
         Drucker, zu Hause, in der Schule oder im Copyshop.
         <br />
         Alle Dateien sind in hoher Qualität und in Ordnern sortiert, sodass Sie <strong>nur das drucken, was Sie
@@ -206,7 +185,7 @@ const FAQ: { q: string; a: ReactNode }[] = [
         Sie haben eine <strong>7-tägige Geld-zurück-Garantie ohne Wenn und Aber</strong>.
         <br />
         Schauen Sie sich die Materialien in Ruhe an. Wenn sie aus irgendeinem Grund nicht Ihren Erwartungen
-        entsprechen, erhalten Sie Ihr Geld vollständig zurück – ohne Aufwand und ohne Fragen.
+        entsprechen, erhalten Sie Ihr Geld vollständig zurück, ohne Aufwand und ohne Fragen.
         <br />
         Wir möchten, dass Sie mit gutem Gefühl kaufen.
       </>
@@ -354,8 +333,8 @@ export default function DeutschEntwuerfePage() {
         <YellowSlab className="pt-8! sm:pt-12!">
           <Container className="flex flex-col items-center text-center">
             <h1 className={`${display} px-2 text-[30px] font-extrabold leading-[1.18] tracking-tight sm:text-5xl md:text-6xl`}>
-              <Mark>150 fertige Deutsch-Unterrichtsentwürfe</Mark>, noch heute herunterladen und{" "}
-              <Mark>direkt im Unterricht einsetzen!</Mark>
+              <Mark>150 Unterrichtsentwürfe für Deutsch:</Mark> Themen, Niveaus, Lernziele und{" "}
+              <Mark>Schritt-für-Schritt-Anleitungen</Mark>, wie Sie jede Phase der Stunde leiten.
             </h1>
 
             <Image
@@ -369,8 +348,9 @@ export default function DeutschEntwuerfePage() {
 
             <p className="mt-7 text-lg font-medium leading-relaxed text-ink-strong/90 sm:text-xl">
               Komplette, sofort einsetzbare Deutschstunden mit{" "}
-              <SoftMark>Lernzielen, Ablauf, Merkregeln, Aktivitäten und Sicherung</SoftMark> – damit Sie Stunden
-              an Vorbereitung sparen und Ihre Schülerinnen und Schüler schneller Fortschritte machen.
+              <SoftMark>Thema, Niveau, Lernzielen, Materialliste, Schritt-für-Schritt-Anleitung, Zeitplan und Aktivitäten</SoftMark>.
+              Die ideale Unterstützung für Lehrkräfte, die Zeit sparen und trotzdem wirkungsvoll unterrichten möchten: mit
+              klugen und durchdachten Unterrichtsstunden.
             </p>
 
             <CheckList items={HERO_BULLETS} onYellow className="mt-8 w-full text-left" />
@@ -381,14 +361,12 @@ export default function DeutschEntwuerfePage() {
           </Container>
         </YellowSlab>
 
-        {/* 2 · O que inclui */}
+        {/* 2 · Cada plano de aula inclui */}
         <LightSection>
           <Container>
             <h2 className={`${display} text-center text-3xl font-black leading-[1.1] tracking-tight text-ink sm:text-4xl md:text-5xl`}>
-              Was ist in den <span className="text-love-500">150 fertigen Deutsch-Unterrichtsentwürfen</span> enthalten?
+              <span className="text-love-500">Jeder Unterrichtsentwurf</span> enthält:
             </h2>
-
-            <CheckList items={INCLUDES_TOP} className="mt-10" />
 
             <Image
               src={`${IMG}/entwuerfe-hauptbild.webp`}
@@ -398,7 +376,23 @@ export default function DeutschEntwuerfePage() {
               className="mt-8 w-full"
             />
 
-            <CheckList items={INCLUDES_BOTTOM} className="mt-10" />
+            <div className="mt-8 flex flex-col gap-6">
+              {LESSON_PARTS.map(({ icon: Icon, title, text }) => (
+                <article key={title} className="clay-card flex items-start gap-4 rounded-[28px] p-5 sm:p-7">
+                  <IconOrb>
+                    <Icon className="h-7 w-7" strokeWidth={2.5} />
+                  </IconOrb>
+                  <div>
+                    <h3 className={`${display} text-xl font-extrabold leading-tight text-ink`}>{title}</h3>
+                    <p className="mt-2 text-base font-medium leading-relaxed text-muted">{text}</p>
+                  </div>
+                </article>
+              ))}
+            </div>
+
+            <div className="mt-12 flex justify-center">
+              <CtaButton href="#oferta">JA, ICH WILL DIE 150 UNTERRICHTSENTWÜRFE</CtaButton>
+            </div>
           </Container>
         </LightSection>
 
@@ -434,23 +428,6 @@ export default function DeutschEntwuerfePage() {
               <Image src={`${IMG}/entwuerfe-hauptbild.webp`} alt={KIT} width={1400} height={1055} className="w-full" />
             </article>
 
-            <h3 className={`${display} mt-12 text-center text-2xl font-extrabold leading-tight text-ink-strong sm:text-3xl`}>
-              <Mark>Jeder Unterrichtsentwurf</Mark> enthält:
-            </h3>
-
-            <div className="mt-8 flex flex-col gap-6">
-              {LESSON_PARTS.map(({ icon: Icon, title, text }) => (
-                <article key={title} className="clay-red-card flex items-start gap-4 rounded-[28px] p-5 sm:p-7">
-                  <IconOrb>
-                    <Icon className="h-7 w-7" strokeWidth={2.5} />
-                  </IconOrb>
-                  <div>
-                    <h4 className={`${display} text-xl font-extrabold leading-tight text-ink-strong`}>{title}</h4>
-                    <p className="mt-2 text-base font-medium leading-relaxed text-ink-strong/85">{text}</p>
-                  </div>
-                </article>
-              ))}
-            </div>
 
             <div className="mt-12 flex justify-center">
               <CtaButton href="#oferta">JA, ICH WILL DIE 150 UNTERRICHTSENTWÜRFE</CtaButton>
@@ -501,12 +478,33 @@ export default function DeutschEntwuerfePage() {
           </Container>
         </YellowSlab>
 
-        {/* 7 · Recursos práticos */}
+        {/* 7 · Recapitulando */}
         <LightSection>
           <Container>
-            <h2 className={`${display} clay-text-gradient text-center text-5xl font-black leading-[1.1] tracking-tight md:text-6xl`}>
-              Weniger Vorbereitung, mehr Lernerfolg!
-            </h2>
+            <SectionTitle>
+              Zusammengefasst: <span className="text-love-500">Das alles erhalten Sie</span>
+            </SectionTitle>
+
+            <CheckList items={RECAP_ITEMS} className="mt-10" />
+
+            <Image
+              src={`${IMG}/entwuerfe-hauptbild.webp`}
+              alt={`Materialien: ${KIT}`}
+              width={1400}
+              height={1055}
+              className="mt-8 w-full"
+            />
+
+            <CheckList items={INCLUDES_BOTTOM} className="mt-10" />
+          </Container>
+        </LightSection>
+
+        {/* 8 · Recursos práticos */}
+        <YellowSlab>
+          <Container>
+            <SectionTitle onYellow>
+              Sparen Sie Zeit, ohne an Wirkung zu verlieren: mit <Mark>klugen und durchdachten Unterrichtsentwürfen!</Mark>
+            </SectionTitle>
             <div className="mt-8 flex justify-center">
               <IconOrb>
                 <ChevronsDown className="h-8 w-8" strokeWidth={3} />
@@ -529,41 +527,12 @@ export default function DeutschEntwuerfePage() {
               ))}
             </div>
           </Container>
-        </LightSection>
-
-        {/* 8 · Por que + Para quem */}
-        <YellowSlab>
-          <Container>
-            <SectionTitle onYellow>
-              Warum verändern die <Mark>150 fertigen Deutsch-Unterrichtsentwürfe</Mark> Ihren Unterricht?
-            </SectionTitle>
-
-            <Image
-              src={`${IMG}/entwuerfe-hauptbild.webp`}
-              alt={`Materialien: ${KIT}`}
-              width={1400}
-              height={1055}
-              className="mt-8 w-full"
-            />
-
-            <div className="clay-red-card mt-8 rounded-[32px] p-6 sm:p-8">
-              <CheckList items={WHY} onYellow />
-            </div>
-
-            <SectionTitle onYellow className="mt-14">
-              Für wen ist dieses Material ideal?
-            </SectionTitle>
-
-            <div className="clay-red-card mt-10 rounded-[32px] p-6 sm:p-8">
-              <CheckList items={FOR_WHOM} onYellow />
-            </div>
-          </Container>
         </YellowSlab>
 
         {/* 9 · Oferta */}
         <LightSection id="oferta" className="scroll-mt-20">
           <Container>
-            <SectionTitle>Ein besonderes Angebot für Sie</SectionTitle>
+            <SectionTitle>Wir haben etwas Besonderes für Sie!</SectionTitle>
             <div className="mt-8 flex justify-center">
               <IconOrb>
                 <ChevronsDown className="h-8 w-8" strokeWidth={3} />
@@ -612,10 +581,6 @@ export default function DeutschEntwuerfePage() {
                   </p>
                   <p className={`${display} mt-1 text-2xl font-black tracking-wide`}>Nur heute</p>
                   <p className={`${display} mt-1 text-8xl font-black leading-none tracking-tight`}>10 €</p>
-                  <p className="mt-6 inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-bold text-[#1a1a1a] shadow-[var(--shadow-clay-orb)]">
-                    <TriangleAlert className="h-4 w-4 text-[#dd0000]" strokeWidth={2.75} />
-                    Zahlung in Ihrer Landeswährung möglich.
-                  </p>
                   <p className="mt-6 text-sm font-bold text-ink-strong/85">Einmalzahlung</p>
 
                   <CtaButton href={CHECKOUT_URL} className="mt-6 sm:min-w-[320px]">
@@ -638,7 +603,7 @@ export default function DeutschEntwuerfePage() {
               <h2 className={`${display} text-3xl font-black tracking-tight sm:text-4xl`}>7 Tage Geld-zurück-Garantie</h2>
               <p className="text-lg font-medium leading-relaxed text-ink-strong/90">
                 Sie kaufen völlig ohne Risiko. Nach dem Kauf haben Sie 7 Tage Zeit, sich alle Materialien in Ruhe
-                anzusehen: Wenn sie nicht Ihren Erwartungen entsprechen, erhalten Sie Ihr Geld vollständig zurück – ganz
+                anzusehen: Wenn sie nicht Ihren Erwartungen entsprechen, erhalten Sie Ihr Geld vollständig zurück, ganz
                 ohne Aufwand.
               </p>
               <CtaButton href={CHECKOUT_URL} className="sm:min-w-[320px]">
@@ -653,7 +618,7 @@ export default function DeutschEntwuerfePage() {
           <Container>
             {/* FAQ */}
             <div className="text-center">
-              <p className={`${display} clay-text-gradient text-7xl font-black leading-none tracking-tight sm:text-8xl`}>FAQ</p>
+              <p className={`${display} text-theme-headline text-7xl font-black leading-none tracking-tight sm:text-8xl`}>FAQ</p>
               <h2 className={`${display} mt-3 text-2xl font-black tracking-wide text-ink sm:text-3xl`}>Häufige Fragen</h2>
             </div>
 

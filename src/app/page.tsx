@@ -406,28 +406,10 @@ export default function DeutschEntwuerfePage() {
           </Container>
         </LightSection>
 
-        {/* 4 · Você terá acesso a + 5 · Datas + 6 · Bônus */}
+        {/* 4 · Datas + Bônus */}
         <YellowSlab id="conteudo">
-          <Container>
-            <SectionTitle onYellow>
-              Mit den <Mark>150 fertigen Deutsch-Unterrichtsentwürfen</Mark> erhalten Sie:
-            </SectionTitle>
-
-            <article className="clay-red-card mt-10 flex flex-col gap-5 rounded-[32px] p-4 sm:p-8">
-              <h3 className={`${display} px-2 text-center text-2xl font-extrabold leading-tight text-ink-strong`}>
-                150 komplette Unterrichtsstunden, sofort einsetzbar
-              </h3>
-              <Image src={`${IMG}/entwuerfe-hauptbild.webp`} alt={KIT} width={1400} height={1055} className="w-full" />
-            </article>
-
-
-            <div className="mt-12 flex justify-center">
-              <CtaButton href="#oferta">JA, ICH WILL DIE 150 UNTERRICHTSENTWÜRFE</CtaButton>
-            </div>
-          </Container>
-
           {/* 5 · Datas */}
-          <Container className="mt-16">
+          <Container>
             <div className="clay-red-card flex flex-col items-center gap-6 rounded-[48px] px-6 py-10 text-center">
               <h2 className={`${display} text-3xl font-black leading-[1.15] tracking-tight text-ink-strong sm:text-4xl md:text-5xl`}>
                 Wenn Sie am <Mark>12., 13. oder 14. Dezember</Mark> kaufen, erhalten Sie außerdem:

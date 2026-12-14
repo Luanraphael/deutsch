@@ -6,7 +6,6 @@ import {
   ChevronsDown,
   Clock,
   Gift,
-  GraduationCap,
   Minus,
   PenLine,
   Plus,
@@ -649,56 +648,11 @@ export default function DeutschEntwuerfePage() {
           </Container>
         </YellowSlab>
 
-        {/* 11 · Quem somos + FAQ */}
+        {/* 11 · FAQ */}
         <LightSection>
           <Container>
-            <h2 className={`${display} clay-text-gradient text-center text-5xl font-black leading-[1.1] tracking-tight md:text-6xl`}>
-              Wer sind wir?
-            </h2>
-
-            <div className="mt-10 flex justify-center">
-              <span className="clay-orb inline-flex h-[180px] w-[180px] items-center justify-center rounded-full bg-gradient-to-br from-[#3a3a3a] to-[#111111] text-[#ffce00]">
-                <GraduationCap className="h-24 w-24" strokeWidth={1.75} />
-              </span>
-            </div>
-
-            <div className="clay-card mt-12 rounded-[32px] p-6 text-base font-medium leading-relaxed text-muted sm:p-8 sm:text-lg [&_strong]:font-bold [&_strong]:text-ink">
-              Hallo, liebe Lehrkraft! 👋
-              <br />
-              <br />
-              Wir sind ein <strong>Team von Deutschlehrkräften</strong> und wissen genau, wie viel Zeit die
-              Unterrichtsvorbereitung kostet: Themen auswählen, Aktivitäten planen, Wortschatz zusammenstellen und
-              überlegen, wie man den Fortschritt jedes Lernenden überprüft.
-              <br />
-              <br />
-              Deshalb haben wir begonnen, <strong>unsere eigenen Stunden als komplette Unterrichtsentwürfe</strong>{" "}
-              aufzuschreiben – mit Lernzielen, Zeitplan, Wortschatz, Aktivitäten und Grammatik-Fokus –, damit wir nicht
-              jede Woche bei null anfangen müssen.
-              <br />
-              <br />
-              Immer mehr Kolleginnen und Kollegen fragten nach diesen Entwürfen für ihre eigenen Kurse. Da wurde uns klar:{" "}
-              <strong>Wir können noch viel mehr Lehrkräften helfen, besser und entspannter zu unterrichten</strong> ✨
-              <br />
-              <br />
-              Heute haben wir alles in einem Paket zusammengefasst: <strong>{KIT}</strong>, ergänzt durch Materialien, die
-              Ihren Unterricht lebendiger, anschaulicher und motivierender machen.
-              <br />
-              <br />
-              Wir glauben: <strong>Eine Lehrkraft mit Zeit und guten Werkzeugen verändert den Lernerfolg ihrer
-              Lernenden</strong> – und wir hoffen, dass Sie diesen Unterschied schon in Ihrer nächsten Stunde spüren.
-              <br />
-              <br />
-              Herzlich willkommen! 💛
-            </div>
-
-            <div className="mt-10 flex justify-center">
-              <CtaButton href={CHECKOUT_URL} className="sm:min-w-[320px]">
-                JETZT KAUFEN
-              </CtaButton>
-            </div>
-
             {/* FAQ */}
-            <div className="mt-20 text-center">
+            <div className="text-center">
               <p className={`${display} clay-text-gradient text-7xl font-black leading-none tracking-tight sm:text-8xl`}>FAQ</p>
               <h2 className={`${display} mt-3 text-2xl font-black tracking-wide text-ink sm:text-3xl`}>Häufige Fragen</h2>
             </div>

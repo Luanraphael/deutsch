@@ -376,7 +376,7 @@ export default function DeutschEntwuerfePage() {
             <CheckList items={HERO_BULLETS} onYellow className="mt-8 w-full text-left" />
 
             <CtaButton href="#oferta" className="mt-10">
-              JA, ICH WILL DIE 150 UNTERRICHTSSTUNDEN
+              JA, ICH WILL DIE 150 UNTERRICHTSENTWÜRFE
             </CtaButton>
           </Container>
         </YellowSlab>
@@ -453,7 +453,7 @@ export default function DeutschEntwuerfePage() {
             </div>
 
             <div className="mt-12 flex justify-center">
-              <CtaButton href="#oferta">JA, ICH WILL DIE 150 UNTERRICHTSSTUNDEN</CtaButton>
+              <CtaButton href="#oferta">JA, ICH WILL DIE 150 UNTERRICHTSENTWÜRFE</CtaButton>
             </div>
           </Container>
 
@@ -496,7 +496,7 @@ export default function DeutschEntwuerfePage() {
             </div>
 
             <div className="mt-12 flex justify-center">
-              <CtaButton href="#oferta">JA, ICH WILL DIE 150 UNTERRICHTSSTUNDEN</CtaButton>
+              <CtaButton href="#oferta">JA, ICH WILL DIE 150 UNTERRICHTSENTWÜRFE</CtaButton>
             </div>
           </Container>
         </YellowSlab>

@@ -33,10 +33,10 @@ const HERO_BULLETS = [
 // Recapitulação depois dos bônus: tudo o que o lead recebe.
 const RECAP_ITEMS = [
   "150 Unterrichtsentwürfe für Deutsch als PDF, von der ersten bis zur letzten Minute durchgeplant",
-  "Vollständiger Stundenkopf mit Thema, Niveau (A1 bis B2) und Lernziel",
-  "Materialliste für jede Stunde, damit Sie nichts improvisieren müssen",
-  "Minutengenauer Ablauf für 45 Minuten: Einstieg, Erarbeitung, Übung und Sicherung",
-  "Schritt-für-Schritt-Leitfaden für die Lehrkraft mit Impulsfragen und Hinweisen zur Fehlerkorrektur",
+  "Vollständiger Kopfbereich mit Thema, Niveau (A1 bis B2) und Lernziel",
+  "Liste der benötigten Materialien für jede Stunde, null Improvisation",
+  "Zeitplan Minute für Minute (45 Minuten): Aufwärmen, Vorstellung des Themas, angeleitete Übung, Abschluss und Festigung",
+  "Leitfaden mit Hinweisen für die Lehrkraft: Schritt-für-Schritt-Anleitungen, Impulsfragen und Korrektur häufiger Fehler",
   "Druckfertige Arbeitsblätter für Ihre Schülerinnen und Schüler",
   "Bonus 01: 100 Fünf-Minuten-Spiele zum Aufwärmen und Auflockern",
   "Bonus 02: Rechtschreib-Profi mit 100 Übungsblättern zu das/dass, Kommasetzung sowie Groß- und Kleinschreibung",
@@ -61,28 +61,28 @@ const TRUST_BADGES = [
 const LESSON_PARTS = [
   {
     icon: Target,
-    title: "Vollständiger Stundenkopf (Thema, Niveau und Lernziel)",
-    text: "Welches Thema unterrichtet wird, für welches Niveau (A1 bis B2) und was Ihre Schülerinnen und Schüler am Ende der Stunde können.",
+    title: "Vollständiger Kopfbereich (Thema, Niveau und Lernziel)",
+    text: "Welches Thema unterrichtet wird, für welches Niveau (A1 bis B2) und was die Schülerinnen und Schüler am Ende der Stunde können werden.",
   },
   {
     icon: ListChecks,
-    title: "Materialliste",
-    text: "Was Sie vor der Stunde bereitlegen: Tafel, ausgedruckte Arbeitsblätter, Kärtchen zum Ausschneiden oder Beamer. So müssen Sie nichts improvisieren.",
+    title: "Liste der benötigten Materialien",
+    text: "Was Sie bereitlegen, bevor Sie das Klassenzimmer betreten (Tafel, ausgedruckte Arbeitsblätter, Karten zum Ausschneiden oder Beamer). Null Improvisation.",
   },
   {
     icon: Clock,
-    title: "Minutengenauer Ablauf (45 Minuten)",
-    text: "Die genaue Zeiteinteilung: Einstieg (5 Min.) → Erarbeitung des Themas (10 Min.) → Angeleitete Übungsphase (20 Min.) → Sicherung und Abschluss (10 Min.).",
+    title: "Zeitplan Minute für Minute (45 Minuten)",
+    text: "Exakte Zeiteinteilung: Aufwärmen (5 Min.) → Vorstellung des Themas (10 Min.) → Angeleitete Übung / Selbst aktiv werden (20 Min.) → Abschluss und Festigung (10 Min.).",
   },
   {
     icon: MessagesSquare,
-    title: "Leitfaden für die Lehrkraft",
-    text: "Schritt-für-Schritt-Anweisungen für jede Phase, Impulsfragen, die Ihre Klasse aktivieren, und Hinweise, wie Sie typische Fehler korrigieren.",
+    title: "Leitfaden mit Hinweisen für die Lehrkraft",
+    text: "Schriftliche Schritt-für-Schritt-Anleitungen, wie Sie jede Phase durchführen, Impulsfragen, um die Klasse einzubinden, und wie Sie häufige Fehler korrigieren.",
   },
   {
     icon: Printer,
     title: "Druckfertige Arbeitsblätter",
-    text: "Das Material für Ihre Schülerinnen und Schüler ist fertig gestaltet und kann in der Übungsphase sofort verteilt werden.",
+    text: "Das Material für die Schülerinnen und Schüler, bereits gestaltet und bereit zum Austeilen in der Übungsphase.",
   },
 ];
 
@@ -141,7 +141,7 @@ const FEATURES = [
 
 const OFFER_ITEMS = [
   "150 Unterrichtsentwürfe für Deutsch als PDF, sofort einsetzbar",
-  "In jedem Unterrichtsentwurf: Stundenkopf, Materialliste, minutengenauer Ablauf, Leitfaden für die Lehrkraft und Arbeitsblätter",
+  "In jedem Unterrichtsentwurf: Kopfbereich, Materialliste, Zeitplan Minute für Minute, Leitfaden für die Lehrkraft und druckfertige Arbeitsblätter",
   "Bonus 01: 100 Fünf-Minuten-Spiele zum Aufwärmen und Auflockern",
   "Bonus 02: Rechtschreib-Profi mit 100 Übungsblättern",
   "Bonus 03: Punkte- & Belohnungssystem (Level-up für Ihre Klasse)",
@@ -245,7 +245,7 @@ function CheckOrb({ size = "md" }: { size?: "sm" | "md" }) {
   const dims = size === "sm" ? "h-6 w-6" : "h-7 w-7";
   return (
     <span
-      className={`clay-orb inline-flex ${dims} shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-emerald-400 to-emerald-600 text-white`}
+      className={`clay-orb inline-flex ${dims} shrink-0 items-center justify-center rounded-full bg-[#2d991c] text-white`}
     >
       <Check className={size === "sm" ? "h-3.5 w-3.5" : "h-4 w-4"} strokeWidth={3.5} />
     </span>
@@ -347,10 +347,10 @@ export default function DeutschEntwuerfePage() {
             />
 
             <p className="mt-7 text-lg font-medium leading-relaxed text-ink-strong/90 sm:text-xl">
-              Komplette, sofort einsetzbare Deutschstunden mit{" "}
-              <SoftMark>Thema, Niveau, Lernzielen, Materialliste, Schritt-für-Schritt-Anleitung, Zeitplan und Aktivitäten</SoftMark>.
-              Die ideale Unterstützung für Lehrkräfte, die Zeit sparen und trotzdem wirkungsvoll unterrichten möchten: mit
-              klugen und durchdachten Unterrichtsstunden.
+              Komplette, sofort einsetzbare Deutschstunden:{" "}
+              <SoftMark>Themen, Niveaus, Lernziele, benötigte Materialien, Schritt-für-Schritt-Anleitungen, Zeitplan und Aktivitäten</SoftMark>.
+              Unterstützungsmaterial für Lehrkräfte, die Zeit sparen und dabei effizient bleiben möchten, mit klugen und gut
+              durchdachten Unterrichtsstunden.
             </p>
 
             <CheckList items={HERO_BULLETS} onYellow className="mt-8 w-full text-left" />
@@ -368,15 +368,7 @@ export default function DeutschEntwuerfePage() {
               <span className="text-love-500">Jeder Unterrichtsentwurf</span> enthält:
             </h2>
 
-            <Image
-              src={`${IMG}/entwuerfe-hauptbild.webp`}
-              alt={`Materialien: ${KIT}`}
-              width={1400}
-              height={1055}
-              className="mt-8 w-full"
-            />
-
-            <div className="mt-8 flex flex-col gap-6">
+            <div className="mt-10 flex flex-col gap-6">
               {LESSON_PARTS.map(({ icon: Icon, title, text }) => (
                 <article key={title} className="clay-card flex items-start gap-4 rounded-[28px] p-5 sm:p-7">
                   <IconOrb>
@@ -404,7 +396,7 @@ export default function DeutschEntwuerfePage() {
                 {badge.icon ? (
                   <Image src={`${IMG}/${badge.icon}`} alt="" width={512} height={512} className="h-[84px] w-[84px]" />
                 ) : (
-                  <span className="clay-orb inline-flex h-[84px] w-[84px] items-center justify-center rounded-full bg-gradient-to-br from-emerald-400 to-emerald-600 text-white">
+                  <span className="clay-orb inline-flex h-[84px] w-[84px] items-center justify-center rounded-full bg-[#2d991c] text-white">
                     <Check className="h-11 w-11" strokeWidth={3.5} />
                   </span>
                 )}
@@ -438,7 +430,7 @@ export default function DeutschEntwuerfePage() {
           <Container className="mt-16">
             <div className="clay-red-card flex flex-col items-center gap-6 rounded-[48px] px-6 py-10 text-center">
               <h2 className={`${display} text-3xl font-black leading-[1.15] tracking-tight text-ink-strong sm:text-4xl md:text-5xl`}>
-                Wenn Sie am <Mark>12., 13. oder 14. Dezember</Mark> kaufen, erhalten Sie zusätzlich
+                Wenn Sie am <Mark>12., 13. oder 14. Dezember</Mark> kaufen, erhalten Sie außerdem:
               </h2>
               <IconOrb>
                 <ChevronsDown className="h-8 w-8" strokeWidth={3} />
@@ -449,17 +441,13 @@ export default function DeutschEntwuerfePage() {
           {/* 6 · Bônus */}
           <Container className="mt-16">
             <SectionTitle onYellow>
-              <Mark>Exklusive Boni</Mark> für einen noch besseren Unterricht
+              <Mark>Exklusive Boni</Mark> für noch bessere Unterrichtsstunden
             </SectionTitle>
             <div className="mt-8 flex justify-center">
               <IconOrb>
                 <Gift className="h-8 w-8" strokeWidth={2.5} />
               </IconOrb>
             </div>
-            <p className="mt-8 text-center text-lg font-medium leading-relaxed text-ink-strong/90">
-              Wenn Sie jetzt kaufen, erhalten Sie nicht nur alle 150 Unterrichtsentwürfe, sondern auch <SoftMark>exklusive Boni</SoftMark>
-              , die Ihren Deutschunterricht lebendiger, anschaulicher und motivierender machen.
-            </p>
 
             <div className="mt-10 flex flex-col gap-8">
               {BONUSES.map((b) => (
@@ -482,7 +470,7 @@ export default function DeutschEntwuerfePage() {
         <LightSection>
           <Container>
             <SectionTitle>
-              Zusammengefasst: <span className="text-love-500">Das alles erhalten Sie</span>
+              Fassen wir zusammen, <span className="text-love-500">was Sie alles erhalten werden:</span>
             </SectionTitle>
 
             <CheckList items={RECAP_ITEMS} className="mt-10" />
@@ -503,7 +491,7 @@ export default function DeutschEntwuerfePage() {
         <YellowSlab>
           <Container>
             <SectionTitle onYellow>
-              Sparen Sie Zeit, ohne an Wirkung zu verlieren: mit <Mark>klugen und durchdachten Unterrichtsentwürfen!</Mark>
+              Sparen Sie Zeit, ohne an Effizienz zu verlieren, mit <Mark>klugen und gut durchdachten Unterrichtsentwürfen!</Mark>
             </SectionTitle>
             <div className="mt-8 flex justify-center">
               <IconOrb>
@@ -513,16 +501,18 @@ export default function DeutschEntwuerfePage() {
 
             <div className="mx-auto mt-12 flex max-w-[480px] flex-col gap-8">
               {FEATURES.map((f) => (
-                <div key={f.title} className="clay-card flex flex-col items-center gap-4 rounded-[32px] p-8 text-center">
-                  <Image
-                    src={`${IMG}/${f.img}`}
-                    alt=""
-                    width={512}
-                    height={512}
-                    className="h-32 w-32 object-contain mix-blend-multiply"
-                  />
-                  <h3 className={`${display} text-2xl font-extrabold leading-tight text-ink`}>{f.title}</h3>
-                  <p className="text-base font-medium leading-relaxed text-muted">{f.text}</p>
+                <div key={f.title} className="clay-red-card flex flex-col items-center gap-4 rounded-[32px] p-8 text-center">
+                  <span className="clay-orb inline-flex h-36 w-36 items-center justify-center rounded-full bg-white ring-4 ring-[#1a1a1a]">
+                    <Image
+                      src={`${IMG}/${f.img}`}
+                      alt=""
+                      width={512}
+                      height={512}
+                      className="h-24 w-24 object-contain mix-blend-multiply"
+                    />
+                  </span>
+                  <h3 className={`${display} text-2xl font-extrabold leading-tight text-ink-strong`}>{f.title}</h3>
+                  <p className="text-base font-medium leading-relaxed text-ink-strong/85">{f.text}</p>
                 </div>
               ))}
             </div>
@@ -618,8 +608,7 @@ export default function DeutschEntwuerfePage() {
           <Container>
             {/* FAQ */}
             <div className="text-center">
-              <p className={`${display} text-theme-headline text-7xl font-black leading-none tracking-tight sm:text-8xl`}>FAQ</p>
-              <h2 className={`${display} mt-3 text-2xl font-black tracking-wide text-ink sm:text-3xl`}>Häufige Fragen</h2>
+              <h2 className={`${display} text-theme-headline text-7xl font-black leading-none tracking-tight sm:text-8xl`}>FAQ</h2>
             </div>
 
             <div className="mt-10 flex flex-col gap-5">
@@ -671,7 +660,7 @@ function BonusPrice({ price }: { price: string }) {
       </span>
       <span className={`${display} text-lg font-extrabold text-ink-strong/60 line-through decoration-2`}>{price}</span>
       <span
-        className={`${display} clay-orb inline-flex items-center rounded-full bg-gradient-to-br from-emerald-400 to-emerald-600 px-5 py-1.5 text-base font-black tracking-widest text-white`}
+        className={`${display} clay-orb inline-flex items-center rounded-full bg-[#2d991c] px-5 py-1.5 text-base font-black tracking-widest text-white`}
       >
         GRATIS
       </span>

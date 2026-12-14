@@ -22,8 +22,8 @@
   --gold-500: #ffce00;
   --gold-600: #f5bd00;
 
-  --clay-success: #10b981;
-  --clay-success-dark: #059669;
+  --clay-success: #2d991c;
+  --clay-success-dark: #2d991c;
   --clay-warning: #f59e0b;
 
   /* 1. Deep Clay (superfícies grandes) */
@@ -43,11 +43,11 @@
 
   /* 3. Clay Button */
   --shadow-clay-button:
-    0 10px 22px rgba(5, 120, 85, 0.3),
+    0 10px 22px rgba(45, 153, 28, 0.32),
     inset 0 2px 4px rgba(255, 255, 255, 0.18),
     inset 0 -4px 8px rgba(0, 0, 0, 0.12);
   --shadow-clay-button-hover:
-    0 14px 28px rgba(5, 120, 85, 0.36),
+    0 14px 28px rgba(45, 153, 28, 0.4),
     inset 0 2px 4px rgba(255, 255, 255, 0.18),
     inset 0 -4px 8px rgba(0, 0, 0, 0.12);
 
@@ -166,7 +166,7 @@ img {
 /* ---------- Botão ---------- */
 
 .clay-button {
-  background: linear-gradient(180deg, #10b981 0%, var(--clay-success-dark) 100%);
+  background: #2d991c;
   color: #fff;
   box-shadow: var(--shadow-clay-button);
   transition: transform 200ms ease, box-shadow 200ms ease;
@@ -178,7 +178,7 @@ img {
 .clay-button:active {
   transform: scale(0.92);
   box-shadow:
-    inset 0 4px 10px rgba(4, 90, 65, 0.45);
+    inset 0 4px 10px rgba(20, 70, 12, 0.45);
 }
 .clay-button:focus-visible {
   outline: none;

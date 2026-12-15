@@ -1,6 +1,9 @@
 import Image from "next/image";
 import type { ReactNode } from "react";
+import BonusDates from "./BonusDates";
+import EinblickCarousel from "./EinblickCarousel";
 import {
+  BookOpen,
   Check,
   ChevronsDown,
   Clock,
@@ -23,6 +26,14 @@ const display = "font-display";
 /* ------------------------------------------------------------------ */
 
 const KIT = "150 fertige Deutsch-Unterrichtsentwürfe";
+
+/** Páginas reais de um plano de aula, na ordem 1 a 5 (carrossel "Ein Blick ins Material"). */
+const EINBLICK = [1, 2, 3, 4, 5].map((n) => ({
+  src: `${IMG}/einblick-${n}.webp`,
+  alt: `Beispielseite ${n} eines Unterrichtsentwurfs`,
+  w: 1055,
+  h: 1491,
+}));
 
 const HERO_BULLETS = [
   "Lebenslanger Zugang",
@@ -338,10 +349,10 @@ export default function DeutschEntwuerfePage() {
             </h1>
 
             <Image
-              src={`${IMG}/entwuerfe-hauptbild.webp`}
+              src={`${IMG}/mockup-hauptbild.webp`}
               alt={KIT}
               width={1400}
-              height={1055}
+              height={1269}
               priority
               className="mx-auto mt-7 w-full"
             />
@@ -406,13 +417,41 @@ export default function DeutschEntwuerfePage() {
           </Container>
         </LightSection>
 
-        {/* 4 · Datas + Bônus */}
+        {/* 4 · Veja por dentro + Datas + Bônus */}
         <YellowSlab id="conteudo">
-          {/* 5 · Datas */}
+          {/* 4a · Veja por dentro do material */}
           <Container>
+            <SectionTitle onYellow>
+              <Mark>Ein Blick</Mark> ins Material
+            </SectionTitle>
+          </Container>
+
+          <div className="mx-auto mt-10 w-full max-w-[1100px] px-2 sm:px-6">
+            <EinblickCarousel slides={EINBLICK} />
+          </div>
+
+          <Container className="mt-10">
+            <div className="clay-red-card relative flex flex-col items-center gap-5 rounded-[36px] px-6 py-9 text-center">
+              <IconOrb>
+                <BookOpen className="h-8 w-8" strokeWidth={2.5} />
+              </IconOrb>
+              <p className={`${display} text-xl font-extrabold leading-snug text-ink-strong sm:text-2xl`}>
+                <Mark>Mehr als 1.000 fertige Deutsch-Unterrichtsentwürfe</Mark>, von A1 bis B2, klar nach{" "}
+                <Mark>Klassenstufen und Lernniveaus</Mark> geordnet, damit Sie schnell die passende Stunde für Ihre Klasse
+                finden.
+              </p>
+            </div>
+          </Container>
+
+          {/* 5 · Datas */}
+          <Container className="mt-16">
             <div className="clay-red-card flex flex-col items-center gap-6 rounded-[48px] px-6 py-10 text-center">
               <h2 className={`${display} text-3xl font-black leading-[1.15] tracking-tight text-ink-strong sm:text-4xl md:text-5xl`}>
-                Wenn Sie am <Mark>12., 13. oder 14. Dezember</Mark> kaufen, erhalten Sie außerdem:
+                Wenn Sie am{" "}
+                <Mark>
+                  <BonusDates />
+                </Mark>{" "}
+                kaufen, erhalten Sie außerdem:
               </h2>
               <IconOrb>
                 <ChevronsDown className="h-8 w-8" strokeWidth={3} />
@@ -458,10 +497,10 @@ export default function DeutschEntwuerfePage() {
             <CheckList items={RECAP_ITEMS} className="mt-10" />
 
             <Image
-              src={`${IMG}/entwuerfe-hauptbild.webp`}
+              src={`${IMG}/mockup-hauptbild.webp`}
               alt={`Materialien: ${KIT}`}
               width={1400}
-              height={1055}
+              height={1269}
               className="mt-8 w-full"
             />
 
@@ -530,10 +569,10 @@ export default function DeutschEntwuerfePage() {
                   </h3>
 
                   <Image
-                    src={`${IMG}/entwuerfe-hauptbild.webp`}
+                    src={`${IMG}/mockup-hauptbild.webp`}
                     alt={KIT}
                     width={1400}
-                    height={1055}
+                    height={1269}
                     className="mt-8 w-full"
                   />
 

@@ -271,3 +271,30 @@ img {
     scroll-behavior: auto !important;
   }
 }
+
+/* Carrossel "Ein Blick ins Material": rolagem infinita contínua, 2 páginas visíveis */
+.einblick-marquee {
+  container-type: inline-size;
+}
+.einblick-slide {
+  width: 50cqw;
+}
+.einblick-track {
+  animation: einblick-scroll linear infinite;
+}
+.einblick-marquee:hover .einblick-track {
+  animation-play-state: paused;
+}
+@keyframes einblick-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .einblick-track {
+    animation-duration: 90s !important;
+  }
+}

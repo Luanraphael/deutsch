@@ -4,9 +4,9 @@ import Script from "next/script";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "150 Unterrichtsentwürfe für Deutsch",
+  title: "1.000 Unterrichtsentwürfe für Deutsch",
   description:
-    "150 Unterrichtsentwürfe für Deutsch: Themen, Niveaus, Lernziele und Schritt-für-Schritt-Anleitungen, wie Sie jede Phase der Stunde leiten.",
+    "1.000 Unterrichtsentwürfe für Deutsch: Themen, Niveaus, Lernziele und Schritt-für-Schritt-Anleitungen, wie Sie jede Phase der Stunde leiten.",
 };
 
 export const viewport: Viewport = {

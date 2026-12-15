@@ -25,7 +25,7 @@ const display = "font-display";
 /* Conteúdo                                                            */
 /* ------------------------------------------------------------------ */
 
-const KIT = "150 fertige Deutsch-Unterrichtsentwürfe";
+const KIT = "1.000 fertige Deutsch-Unterrichtsentwürfe";
 
 /** Páginas reais de um plano de aula, na ordem 1 a 5 (carrossel "Ein Blick ins Material"). */
 const EINBLICK = [1, 2, 3, 4, 5].map((n) => ({
@@ -43,7 +43,7 @@ const HERO_BULLETS = [
 
 // Recapitulação depois dos bônus: tudo o que o lead recebe.
 const RECAP_ITEMS = [
-  "150 Unterrichtsentwürfe für Deutsch als PDF, von der ersten bis zur letzten Minute durchgeplant",
+  "1.000 Unterrichtsentwürfe für Deutsch als PDF, von der ersten bis zur letzten Minute durchgeplant",
   "Vollständiger Kopfbereich mit Thema, Niveau (A1 bis B2) und Lernziel",
   "Liste der benötigten Materialien für jede Stunde, null Improvisation",
   "Zeitplan Minute für Minute (45 Minuten): Aufwärmen, Vorstellung des Themas, angeleitete Übung, Abschluss und Festigung",
@@ -151,7 +151,7 @@ const FEATURES = [
 ];
 
 const OFFER_ITEMS = [
-  "150 Unterrichtsentwürfe für Deutsch als PDF, sofort einsetzbar",
+  "1.000 Unterrichtsentwürfe für Deutsch als PDF, sofort einsetzbar",
   "In jedem Unterrichtsentwurf: Kopfbereich, Materialliste, Zeitplan Minute für Minute, Leitfaden für die Lehrkraft und druckfertige Arbeitsblätter",
   "Bonus 01: 100 Fünf-Minuten-Spiele zum Aufwärmen und Auflockern",
   "Bonus 02: Rechtschreib-Profi mit 100 Übungsblättern",
@@ -344,15 +344,15 @@ export default function DeutschEntwuerfePage() {
         <YellowSlab className="pt-8! sm:pt-12!">
           <Container className="flex flex-col items-center text-center">
             <h1 className={`${display} px-2 text-[30px] font-extrabold leading-[1.18] tracking-tight sm:text-5xl md:text-6xl`}>
-              <Mark>150 Unterrichtsentwürfe für Deutsch:</Mark> Themen, Niveaus, Lernziele und{" "}
+              <Mark>1.000 Unterrichtsentwürfe für Deutsch:</Mark> Themen, Niveaus, Lernziele und{" "}
               <Mark>Schritt-für-Schritt-Anleitungen</Mark>, wie Sie jede Phase der Stunde leiten.
             </h1>
 
             <Image
-              src={`${IMG}/mockup-hauptbild.webp`}
+              src={`${IMG}/mockup-1000-hauptbild.webp`}
               alt={KIT}
-              width={1400}
-              height={1269}
+              width={1292}
+              height={1070}
               priority
               className="mx-auto mt-7 w-full"
             />
@@ -367,7 +367,7 @@ export default function DeutschEntwuerfePage() {
             <CheckList items={HERO_BULLETS} onYellow className="mt-8 w-full text-left" />
 
             <CtaButton href="#oferta" className="mt-10">
-              JA, ICH WILL DIE 150 UNTERRICHTSENTWÜRFE
+              JA, ICH WILL DIE 1.000 UNTERRICHTSENTWÜRFE
             </CtaButton>
           </Container>
         </YellowSlab>
@@ -394,7 +394,7 @@ export default function DeutschEntwuerfePage() {
             </div>
 
             <div className="mt-12 flex justify-center">
-              <CtaButton href="#oferta">JA, ICH WILL DIE 150 UNTERRICHTSENTWÜRFE</CtaButton>
+              <CtaButton href="#oferta">JA, ICH WILL DIE 1.000 UNTERRICHTSENTWÜRFE</CtaButton>
             </div>
           </Container>
         </LightSection>
@@ -482,7 +482,7 @@ export default function DeutschEntwuerfePage() {
             </div>
 
             <div className="mt-12 flex justify-center">
-              <CtaButton href="#oferta">JA, ICH WILL DIE 150 UNTERRICHTSENTWÜRFE</CtaButton>
+              <CtaButton href="#oferta">JA, ICH WILL DIE 1.000 UNTERRICHTSENTWÜRFE</CtaButton>
             </div>
           </Container>
         </YellowSlab>
@@ -497,10 +497,10 @@ export default function DeutschEntwuerfePage() {
             <CheckList items={RECAP_ITEMS} className="mt-10" />
 
             <Image
-              src={`${IMG}/mockup-hauptbild.webp`}
+              src={`${IMG}/mockup-1000-hauptbild.webp`}
               alt={`Materialien: ${KIT}`}
-              width={1400}
-              height={1269}
+              width={1292}
+              height={1070}
               className="mt-8 w-full"
             />
 
@@ -569,10 +569,10 @@ export default function DeutschEntwuerfePage() {
                   </h3>
 
                   <Image
-                    src={`${IMG}/mockup-hauptbild.webp`}
+                    src={`${IMG}/mockup-1000-hauptbild.webp`}
                     alt={KIT}
-                    width={1400}
-                    height={1269}
+                    width={1292}
+                    height={1070}
                     className="mt-8 w-full"
                   />
 

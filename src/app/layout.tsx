@@ -6,7 +6,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "1.000 Unterrichtsentwürfe für Deutsch",
   description:
-    "1.000 Unterrichtsentwürfe für Deutsch: Themen, Niveaus, Lernziele und Schritt-für-Schritt-Anleitungen, wie Sie jede Phase der Stunde leiten.",
+    "1.000 Unterrichtsentwürfe für Deutsch: Themen, Klassenstufen, Lernziele und Schritt-für-Schritt-Anleitungen, wie Sie jede Phase der Stunde leiten.",
 };
 
 export const viewport: Viewport = {

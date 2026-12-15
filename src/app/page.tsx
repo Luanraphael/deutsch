@@ -44,7 +44,7 @@ const HERO_BULLETS = [
 // Recapitulação depois dos bônus: tudo o que o lead recebe.
 const RECAP_ITEMS = [
   "1.000 Unterrichtsentwürfe für Deutsch als PDF, von der ersten bis zur letzten Minute durchgeplant",
-  "Vollständiger Kopfbereich mit Thema, Niveau (A1 bis B2) und Lernziel",
+  "Vollständiger Kopfbereich mit Thema, Klassenstufe (von der Vorschule bis zum Abitur) und Lernziel",
   "Liste der benötigten Materialien für jede Stunde, null Improvisation",
   "Zeitplan Minute für Minute (45 Minuten): Aufwärmen, Vorstellung des Themas, angeleitete Übung, Abschluss und Festigung",
   "Leitfaden mit Hinweisen für die Lehrkraft: Schritt-für-Schritt-Anleitungen, Impulsfragen und Korrektur häufiger Fehler",
@@ -72,8 +72,8 @@ const TRUST_BADGES = [
 const LESSON_PARTS = [
   {
     icon: Target,
-    title: "Vollständiger Kopfbereich (Thema, Niveau und Lernziel)",
-    text: "Welches Thema unterrichtet wird, für welches Niveau (A1 bis B2) und was die Schülerinnen und Schüler am Ende der Stunde können werden.",
+    title: "Vollständiger Kopfbereich (Thema, Klassenstufe und Lernziel)",
+    text: "Welches Thema unterrichtet wird, für welche Klassenstufe (von der Vorschule bis zum Abitur) und was die Schülerinnen und Schüler am Ende der Stunde können werden.",
   },
   {
     icon: ListChecks,
@@ -344,7 +344,7 @@ export default function DeutschEntwuerfePage() {
         <YellowSlab className="pt-8! sm:pt-12!">
           <Container className="flex flex-col items-center text-center">
             <h1 className={`${display} px-2 text-[30px] font-extrabold leading-[1.18] tracking-tight sm:text-5xl md:text-6xl`}>
-              <Mark>1.000 Unterrichtsentwürfe für Deutsch:</Mark> Themen, Niveaus, Lernziele und{" "}
+              <Mark>1.000 Unterrichtsentwürfe für Deutsch:</Mark> Themen, Klassenstufen, Lernziele und{" "}
               <Mark>Schritt-für-Schritt-Anleitungen</Mark>, wie Sie jede Phase der Stunde leiten.
             </h1>
 
@@ -359,7 +359,7 @@ export default function DeutschEntwuerfePage() {
 
             <p className="mt-7 text-lg font-medium leading-relaxed text-ink-strong/90 sm:text-xl">
               Komplette, sofort einsetzbare Deutschstunden:{" "}
-              <SoftMark>Themen, Niveaus, Lernziele, benötigte Materialien, Schritt-für-Schritt-Anleitungen, Zeitplan und Aktivitäten</SoftMark>.
+              <SoftMark>Themen, Klassenstufen, Lernziele, benötigte Materialien, Schritt-für-Schritt-Anleitungen, Zeitplan und Aktivitäten</SoftMark>.
               Unterstützungsmaterial für Lehrkräfte, die Zeit sparen und dabei effizient bleiben möchten, mit klugen und gut
               durchdachten Unterrichtsstunden.
             </p>
@@ -436,7 +436,7 @@ export default function DeutschEntwuerfePage() {
                 <BookOpen className="h-8 w-8" strokeWidth={2.5} />
               </IconOrb>
               <p className={`${display} text-xl font-extrabold leading-snug text-ink-strong sm:text-2xl`}>
-                <Mark>Mehr als 1.000 fertige Deutsch-Unterrichtsentwürfe</Mark>, von A1 bis B2, klar nach{" "}
+                <Mark>Mehr als 1.000 fertige Deutsch-Unterrichtsentwürfe</Mark>, von der Vorschule bis zum Abitur, klar nach{" "}
                 <Mark>Klassenstufen und Lernniveaus</Mark> geordnet, damit Sie schnell die passende Stunde für Ihre Klasse
                 finden.
               </p>

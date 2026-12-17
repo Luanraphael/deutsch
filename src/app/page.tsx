@@ -18,7 +18,7 @@ import {
 } from "lucide-react";
 
 const IMG = "/mesaposta";
-const CHECKOUT_URL = "https://pay.hotmart.com/P108931264C?checkoutMode=10";
+const CHECKOUT_URL = "https://pay.cakto.com.br/yvpnuya_1485619";
 const display = "font-display";
 
 /* ------------------------------------------------------------------ */
